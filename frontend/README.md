@@ -1,6 +1,8 @@
-# TalentGrid — Job Portal React Frontend
+# TalentGrid — Simple Job Portal UI
 
-React + Vite frontend built for the Spring Boot + MongoDB backend ([JobPortal-Backend-SpringBoot-MongoDB](https://github.com/RishikeshPalkar/JobPortal-Backend-SpringBoot-MongoDB)).
+A **simple React + Vite UI** built for the Spring Boot + MongoDB Atlas backend (`../backend`). This project was created to learn and experiment with **MongoDB Atlas** and **Atlas Full-Text Search**.
+
+![Simple React Frontend UI](docs/ui-preview.png)
 
 ## Backend Endpoints Integrated
 
